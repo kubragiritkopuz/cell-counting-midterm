@@ -1,0 +1,16 @@
+group,sequence,frame,filename,ref_count
+development,01,2,t002.tif,23
+development,01,4,t004.tif,23
+development,01,8,t008.tif,23
+development,01,10,t010.tif,23
+development,01,52,t052.tif,21
+development,01,56,t056.tif,21
+development,01,57,t057.tif,21
+development,01,58,t058.tif,21
+development,01,59,t059.tif,21
+development,01,60,t060.tif,21
+validation,01,21,t021.tif,24
+validation,01,25,t025.tif,24
+validation,01,38,t038.tif,24
+validation,01,44,t044.tif,24
+validation,01,76,t076.tif,21
