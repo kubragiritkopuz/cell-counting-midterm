@@ -1,0 +1,43 @@
+{
+  "nihai_pipeline": {
+    "aday": "B",
+    "tanim": "Gaussian 5x5 → CLAHE(4,8) → k-means k=3 → açma 5 → kapama 5",
+    "cfg": {
+      "min_area": 75,
+      "intensity": "clahe",
+      "intensity_params": {
+        "clip": 4.0,
+        "tile": 8
+      },
+      "filter": "gaussian",
+      "filter_params": {
+        "ksize": 5
+      },
+      "filter_order": "before",
+      "seg": "kmeans",
+      "seg_params": {
+        "k": 3
+      },
+      "morph_steps": [
+        [
+          "open",
+          5
+        ],
+        [
+          "close",
+          5
+        ]
+      ]
+    },
+    "validation_MAE": 0.8,
+    "validation_RMSE": 0.89
+  },
+  "baseline": {
+    "tanim": "Otsu + 8-bağlantılı CCL, min_area=100",
+    "cfg": {
+      "min_area": 100,
+      "intensity": "none"
+    }
+  },
+  "seed": 31083
+}
