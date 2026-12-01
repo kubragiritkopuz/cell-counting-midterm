@@ -54,17 +54,17 @@ nbstripout --install               # isteğe bağlı: notebook çıktılarını 
 `main.ipynb` dosyasını açın, `.venv` çekirdeğini seçin ve hücreleri **yukarıdan aşağıya sırayla**
 çalıştırın. Rastgelelik içeren tek adım kare seçimidir ve sabit seed ile tekrarlanabilirdir.
 
-| Aşama | Notebook hücreleri | Üretilen dosya |
+| Aşama | Notebook bölümü / hücreler | Üretilen dosya |
 |---|---|---|
-| Kurulum, veri inceleme | Hücre 1–4 | — |
-| Kare seçimi (seed = 31083) | Hücre 5–7 | `selected_frames.csv`, `reference_counts_devval.csv` |
-| Baseline | Hücre 8–11 | `baseline_config.json` |
-| Deneyler (E00–E42) | Hücre 12–22 | `experiments.csv` |
-| Aday pipeline'lar | Hücre 23–25 | `candidate_pipelines.json`, `candidate_min_area_tuning.csv` |
-| Doğrulama | Hücre 26 | `validation_results.csv` |
-| **Kilit** (test referansları okunmadan) | Hücre 27 | `final_pipeline.json`, `test_predictions_locked.csv` |
-| Test ve zamansal analiz | Hücre 28 ve sonrası | `test_results.csv`, `test_summary.csv` |
-| Sonradan analiz (seçimi etkilemez) | Son hücreler | `posthoc_candidates_test.csv` |
+| Kurulum, yardımcı fonksiyonlar, veri inceleme | 1–4. Kısım, Hücre 1–4b | — |
+| Kare seçimi (seed = 31083) | 5. Kısım, Hücre 5–7b | `selected_frames.csv`, `reference_counts_devval.csv` |
+| Baseline | 6. Kısım, Hücre 8–11 | `baseline_config.json` |
+| Deneyler (E00–E42) | 7. Kısım, Hücre 12–22b | `experiments.csv` |
+| Aday pipeline'lar ve doğrulama | 8. Kısım, Hücre 23–26 | `candidate_pipelines.json`, `candidate_min_area_tuning.csv`, `validation_results.csv` |
+| **Kilit** (test referansları okunmadan) | 9. Kısım, Hücre 27 | `final_pipeline.json`, `test_predictions_locked.csv` |
+| Test, zamansal analiz, örnekler | 9. Kısım, Hücre 28–31 | `test_results.csv`, `test_summary.csv` |
+| Sonradan analiz (seçimi etkilemez) | 10. Kısım, Hücre 32 | `posthoc_candidates_test.csv` |
+| Rapor Şekil 4 | 10. Kısım, Hücre 33 | `sekil4_pipeline_asamalari.png` (depoya eklenmez) |
 
 ## Deneysel tasarım
 
