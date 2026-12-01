@@ -1,0 +1,16 @@
+# Python 3.11.9 ile test edilmiştir
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.1.1
+scikit-image==0.26.0
+opencv-python==5.0.0.93
+matplotlib==3.11.2
+tifffile==2026.3.3
+imagecodecs==2026.3.6    # veri setindeki LZW sıkıştırmalı TIFF'leri okumak için gerekli
+PyWavelets==1.9.0
+
+# Notebook'u çalıştırmak için
+ipykernel
+
+# Git'e çıktısız notebook göndermek için (bkz. .gitattributes)
+nbstripout
