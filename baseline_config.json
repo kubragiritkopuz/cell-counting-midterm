@@ -1,0 +1,8 @@
+{
+  "yogunluk_donusumu": "yok",
+  "filtre": "yok",
+  "segmentasyon": "Otsu (cv2.THRESH_OTSU)",
+  "bagli_bilesen": "8-bağlantılı (cv2.connectedComponentsWithStats)",
+  "min_area": 100,
+  "min_area_secimi": "10 geliştirme karesinde en düşük MAE (eşitlikte en küçük)"
+}
