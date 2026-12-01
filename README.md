@@ -46,7 +46,14 @@ Referans hücre sayıları TRA anotasyonlarından (her karedeki farklı hücre k
 python3.11 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-nbstripout --install               # isteğe bağlı: notebook çıktılarını commit'lerden temizler
+```
+
+Notebook Git'e gönderilirken `tools/strip_images.py` filtresiyle **yalnızca görsel çıktıları** silinir;
+metin çıktıları (tablolar, metrikler) GitHub'da görünür. Filtreyi kendi kopyanızda etkinleştirmek için:
+
+```bash
+git config filter.stripimg.clean "python3 tools/strip_images.py"
+git config filter.stripimg.smudge cat
 ```
 
 ## Çalıştırma
@@ -83,7 +90,8 @@ nbstripout --install               # isteğe bağlı: notebook çıktılarını 
 ## Depo içeriği
 
 ```
-├── main.ipynb                    Tüm kod ve açıklamalar
+├── main.ipynb                    Tüm kod ve açıklamalar (görsel çıktılar hariç)
+├── tools/strip_images.py         Git filtresi: görsel çıktıları siler
 ├── requirements.txt
 ├── selected_frames.csv           Seçilen kareler
 ├── reference_counts_devval.csv   Geliştirme + doğrulama referans sayıları
@@ -99,7 +107,8 @@ nbstripout --install               # isteğe bağlı: notebook çıktılarını 
 ```
 
 Veri seti görüntüleri ve bunlardan üretilen şekiller (`data/`, `*.png`) ile rapor dosyası `.gitignore`
-ile depo dışında tutulmaktadır.
+ile depo dışında tutulmaktadır; notebook'taki grafikler de aynı nedenle Git'e gönderilmez
+(ödev kuralı 18.5). Grafikler notebook yerel olarak çalıştırıldığında yeniden üretilir.
 
 ## Kaynak
 

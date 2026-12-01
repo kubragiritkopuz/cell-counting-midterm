@@ -1,3 +1,2 @@
-*.ipynb filter=nbstripout
-*.zpln filter=nbstripout
+*.ipynb filter=stripimg
 *.ipynb diff=ipynb

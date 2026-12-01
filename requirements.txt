@@ -12,5 +12,3 @@ PyWavelets==1.9.0
 # Notebook'u çalıştırmak için
 ipykernel
 
-# Git'e çıktısız notebook göndermek için (bkz. .gitattributes)
-nbstripout
