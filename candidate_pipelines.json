@@ -1,0 +1,70 @@
+{
+  "A": {
+    "ad": "Gaussian 5x5 → CLAHE(4,8) → sabit eşik 40 → kapama 3",
+    "cfg": {
+      "min_area": 100,
+      "intensity": "clahe",
+      "intensity_params": {
+        "clip": 4.0,
+        "tile": 8
+      },
+      "filter": "gaussian",
+      "filter_params": {
+        "ksize": 5
+      },
+      "filter_order": "before",
+      "seg": "fixed",
+      "seg_params": {
+        "thr": 40
+      },
+      "morph_steps": [
+        [
+          "close",
+          3
+        ]
+      ]
+    }
+  },
+  "B": {
+    "ad": "Gaussian 5x5 → CLAHE(4,8) → k-means k=3 → açma 5 → kapama 5",
+    "cfg": {
+      "min_area": 75,
+      "intensity": "clahe",
+      "intensity_params": {
+        "clip": 4.0,
+        "tile": 8
+      },
+      "filter": "gaussian",
+      "filter_params": {
+        "ksize": 5
+      },
+      "filter_order": "before",
+      "seg": "kmeans",
+      "seg_params": {
+        "k": 3
+      },
+      "morph_steps": [
+        [
+          "open",
+          5
+        ],
+        [
+          "close",
+          5
+        ]
+      ]
+    }
+  },
+  "C": {
+    "ad": "CLAHE(4,8) → Laplace keskinleştirme → Otsu",
+    "cfg": {
+      "min_area": 100,
+      "intensity": "clahe",
+      "intensity_params": {
+        "clip": 4.0,
+        "tile": 8
+      },
+      "filter": "laplacian_sharpen"
+    }
+  }
+}
