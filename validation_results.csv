@@ -1,0 +1,5 @@
+Pipeline,Tanım,Validation MAE,Validation RMSE,Bias,Exact,Ortalama süre (ms),Adım,Tahminler,Seçim
+Aday A,"Gaussian 5x5 → CLAHE(4,8) → sabit eşik 40 → kapama 3",1.6,1.79,-1.6,0.2,10.2,5,"[22, 22, 22, 22, 21]",—
+Aday B,"Gaussian 5x5 → CLAHE(4,8) → k-means k=3 → açma 5 → kapama 5",0.8,0.89,-0.4,0.2,26.1,6,"[23, 25, 23, 23, 21]",Nihai pipeline
+Aday C,"CLAHE(4,8) → Laplace keskinleştirme → Otsu",1.0,1.48,0.2,0.4,38.7,4,"[23, 23, 24, 24, 24]",—
+Baseline (referans),"Otsu + 8-CCL, min_area=100",6.4,7.51,-6.4,0.2,3.2,3,"[13, 14, 19, 18, 21]",—
