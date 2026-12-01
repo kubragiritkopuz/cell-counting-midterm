@@ -1,0 +1,18 @@
+Deney,Yogunluk,Filtre,Segmentasyon,Morfoloji,Parametreler,MAE,RMSE,Bias,Exact,Sure_ms,Tahminler,Not
+E00,none,none,otsu,none,"{""min_area"": 100}",7.0,9.02,-6.8,0.1,5.7,"[10, 10, 9, 8, 16, 17, 19, 22, 18, 21]",Baseline (dönüşüm yok)
+E01,stretch,none,otsu,none,"{""min_area"": 100, ""intensity_params"": {""p_low"": 0.5, ""p_high"": 99.5}}",5.9,7.41,-5.9,0.1,25.5,"[12, 12, 12, 11, 19, 18, 17, 19, 18, 21]",
+E02,stretch,none,otsu,none,"{""min_area"": 100, ""intensity_params"": {""p_low"": 1, ""p_high"": 99}}",5.3,5.47,-5.3,0.0,22.4,"[17, 14, 19, 19, 16, 16, 16, 16, 16, 16]",
+E03,stretch,none,otsu,none,"{""min_area"": 100, ""intensity_params"": {""p_low"": 2, ""p_high"": 98}}",5.0,5.2,-5.0,0.0,26.0,"[16, 16, 19, 16, 16, 17, 17, 17, 18, 16]",
+E04,hist_eq,none,otsu,none,"{""min_area"": 100}",164.2,170.78,164.2,0.0,30.3,"[207, 204, 194, 142, 130, 114, 149, 233, 224, 263]",
+E05,clahe,none,otsu,none,"{""min_area"": 100, ""intensity_params"": {""clip"": 2.0, ""tile"": 8}}",5.3,5.54,-5.3,0.0,9.1,"[16, 17, 20, 14, 16, 17, 16, 16, 16, 17]",
+E06,clahe,none,otsu,none,"{""min_area"": 100, ""intensity_params"": {""clip"": 4.0, ""tile"": 8}}",4.7,4.79,-4.7,0.0,9.3,"[17, 18, 18, 17, 16, 17, 17, 17, 18, 16]",
+E07,clahe,none,otsu,none,"{""min_area"": 100, ""intensity_params"": {""clip"": 2.0, ""tile"": 16}}",4.7,5.07,-4.7,0.1,6.4,"[15, 17, 23, 19, 16, 17, 16, 16, 16, 16]",
+E08,hist_match,none,otsu,none,"{""min_area"": 100, ""intensity_params"": {""ref_file"": ""t004.tif""}}",10.3,10.4,-10.3,0.0,29.0,"[12, 10, 12, 11, 13, 11, 11, 12, 11, 12]",Referans geliştirme kümesinden
+E09,clahe,gaussian,otsu,none,"{""min_area"": 100, ""intensity_params"": {""clip"": 4.0, ""tile"": 8}, ""filter_params"": {""ksize"": 3}}",4.4,4.45,-4.4,0.0,6.9,"[19, 18, 20, 18, 16, 16, 17, 16, 17, 17]",σ≈0.8 (ksize'dan)
+E10,clahe,gaussian,otsu,none,"{""min_area"": 100, ""intensity_params"": {""clip"": 4.0, ""tile"": 8}, ""filter_params"": {""ksize"": 5}}",4.7,4.83,-4.7,0.0,5.8,"[16, 18, 20, 17, 16, 17, 17, 16, 17, 17]",σ≈1.1 (ksize'dan)
+E11,clahe,gaussian,otsu,none,"{""min_area"": 100, ""intensity_params"": {""clip"": 4.0, ""tile"": 8}, ""filter_params"": {""ksize"": 7}}",4.7,4.83,-4.7,0.0,6.1,"[16, 18, 20, 17, 16, 16, 17, 17, 17, 17]",σ≈1.4 (ksize'dan)
+E12,clahe,median,otsu,none,"{""min_area"": 100, ""intensity_params"": {""clip"": 4.0, ""tile"": 8}, ""filter_params"": {""ksize"": 3}}",4.2,4.4,-4.2,0.0,6.5,"[17, 16, 19, 18, 17, 18, 18, 18, 18, 17]",
+E13,clahe,median,otsu,none,"{""min_area"": 100, ""intensity_params"": {""clip"": 4.0, ""tile"": 8}, ""filter_params"": {""ksize"": 5}}",4.8,4.98,-4.8,0.0,7.8,"[16, 17, 18, 16, 17, 17, 17, 17, 18, 17]",
+E14,clahe,laplacian_sharpen,otsu,none,"{""min_area"": 100, ""intensity_params"": {""clip"": 4.0, ""tile"": 8}}",1.9,2.39,0.1,0.2,54.3,"[19, 20, 22, 22, 22, 23, 21, 24, 21, 25]",3x3 Laplace çekirdeği
+E15,clahe,unsharp,otsu,none,"{""min_area"": 100, ""intensity_params"": {""clip"": 4.0, ""tile"": 8}, ""filter_params"": {""sigma"": 2.0, ""amount"": 1.0}}",3.7,3.81,-3.7,0.0,7.4,"[20, 20, 19, 18, 16, 17, 17, 18, 19, 17]",
+E16,clahe,gaussian,otsu,none,"{""min_area"": 100, ""intensity_params"": {""clip"": 4.0, ""tile"": 8}, ""filter_params"": {""ksize"": 5}, ""filter_order"": ""before""}",2.2,2.97,-1.0,0.2,5.6,"[18, 18, 22, 18, 22, 21, 21, 22, 22, 24]",Gaussian 5x5 CLAHE'den ÖNCE
